@@ -3,7 +3,7 @@
 Norsk portefølje med et interaktivt arbeidsrom, sju prosjektpresentasjoner,
 arbeidserfaring og kontaktlenker.
 
-**Nettside:** https://trym.cloud/
+**Nettside:** https://trym.vidt.no/
 
 **GitHub Pages-speil:** https://trymhaak.github.io/portfolio/
 
@@ -35,10 +35,10 @@ Temavalg og animasjonspreferanse lagres lokalt. Redusert bevegelse respekteres.
 
 ## Publisering
 
-Trym.cloud publiseres fra nettstedets eksisterende Cloudflare Pages-prosjekt.
+trym.vidt.no publiseres fra nettstedets eksisterende Cloudflare Pages-prosjekt.
 Porteføljen importeres der som Astro-forside med `scripts/import-portfolio.mjs`,
 mens CV, tekniske notater, API-katalog og nyhetsfeed beholder adressene sine.
-Endringer her må også importeres og publiseres i trym.cloud-repoet.
+Endringer her må også importeres og publiseres i nettstedets repo.
 Ved endringer i JavaScript/CSS oppdateres den felles `v=`-versjonen i
 `index.html` og modulimportene i `app.js`, slik at tidligere besøkende
 ikke får gammel kode sammen med ny HTML.

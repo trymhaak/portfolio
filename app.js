@@ -1,5 +1,5 @@
-import { projects } from "./projects.js?v=20261011-reference-2";
-import { createInstruments } from "./signal.js?v=20261011-reference-2";
+import { projects } from "./projects.js?v=20261222-domene-1";
+import { createInstruments } from "./signal.js?v=20261222-domene-1";
 
 const $ = (selector) => document.querySelector(selector);
 const escapeHTML = (value) =>
@@ -162,7 +162,7 @@ function loadCode(source) {
   setTimeout(step, 650);
 }
 loadCode(fallbackCode);
-fetch("projects.js?v=20261011-reference-2")
+fetch("projects.js?v=20261222-domene-1")
   .then((response) => {
     if (!response.ok) throw new Error("Source unavailable");
     return response.text();
@@ -196,7 +196,7 @@ const wheel = $("#project-wheel");
 wheel.innerHTML = pages
   .map(
     (p, i) =>
-      `<button class="wheel-item" id="wheel-${p.id}" role="option" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" data-page="${p.id}" aria-label="${escapeHTML(p.name)}"><span class="wheel-thumb ${p.kind === "themes" ? "thumb-themes" : !p.image ? "thumb-grid" : ""}">${p.image ? `<img src="${p.image}" alt="" loading="eager">` : `<span class="${p.kind === "identity" ? "thumb-monogram" : "thumb-symbol"}">${escapeHTML(p.symbol)}</span><span class="thumb-subtitle">${p.kind === "identity" ? "TRYM HÅKANSSON" : escapeHTML(p.category || "TRYM.CLOUD")}</span>`}</span><span class="wheel-label">${escapeHTML(p.name)}</span></button>`,
+      `<button class="wheel-item" id="wheel-${p.id}" role="option" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" data-page="${p.id}" aria-label="${escapeHTML(p.name)}"><span class="wheel-thumb ${p.kind === "themes" ? "thumb-themes" : !p.image ? "thumb-grid" : ""}">${p.image ? `<img src="${p.image}" alt="" loading="eager">` : `<span class="${p.kind === "identity" ? "thumb-monogram" : "thumb-symbol"}">${escapeHTML(p.symbol)}</span><span class="thumb-subtitle">${p.kind === "identity" ? "TRYM HÅKANSSON" : escapeHTML(p.category || "TRYM.VIDT.NO")}</span>`}</span><span class="wheel-label">${escapeHTML(p.name)}</span></button>`,
   )
   .join("");
 wheel.addEventListener("dragstart", (event) => event.preventDefault());
@@ -443,7 +443,7 @@ function pageSequence(id) {
       },
       {
         command: "ls links/",
-        html: `<div class="terminal-links">${link("https://github.com/trymhaak", "github")}${link("https://www.linkedin.com/in/trym-haakansson", "linkedin")}${link("https://trym.cloud/cv/", "full CV")}</div>`,
+        html: `<div class="terminal-links">${link("https://github.com/trymhaak", "github")}${link("https://www.linkedin.com/in/trym-haakansson", "linkedin")}${link("https://trym.vidt.no/cv/", "full CV")}</div>`,
       },
     ];
   if (id === "prosjekter")
@@ -461,7 +461,7 @@ function pageSequence(id) {
       },
       {
         command: "history --work",
-        html: `<div class="experience-row"><time>2026–nå</time><h3>Spirhed / Senior Cybersecurity Consultant</h3><p>Microsoft Sentinel, Defender XDR og Entra ID. Arkitektur, implementering og tekniske piloter.</p></div><div class="experience-row"><time>2025–2026</time><h3>Crayon / Lead, Security Operations</h3><p>Bygget MDR-tjenesten fra grunnen, fra tjenestetilbud til onboarding og drift.</p></div><div class="experience-row"><time>2022–2025</time><h3>Crayon / sikkerhets- og konsulentroller</h3><p>Hendelseshåndtering, trusseljakt, identitet og KQL.</p></div>${link("https://trym.cloud/cv/", "les hele CV-en")}`,
+        html: `<div class="experience-row"><time>2026–nå</time><h3>Spirhed / Senior Cybersecurity Consultant</h3><p>Microsoft Sentinel, Defender XDR og Entra ID. Arkitektur, implementering og tekniske piloter.</p></div><div class="experience-row"><time>2025–2026</time><h3>Crayon / Lead, Security Operations</h3><p>Bygget MDR-tjenesten fra grunnen, fra tjenestetilbud til onboarding og drift.</p></div><div class="experience-row"><time>2022–2025</time><h3>Crayon / sikkerhets- og konsulentroller</h3><p>Hendelseshåndtering, trusseljakt, identitet og KQL.</p></div>${link("https://trym.vidt.no/cv/", "les hele CV-en")}`,
       },
       {
         command: "cat labs.txt",
@@ -490,8 +490,8 @@ function pageSequence(id) {
         html: `<h1>En god samtale er en god start.</h1><p>Et spørsmål om sikkerhet, et prosjekt eller noe du vil bygge?</p><div class="directory" style="margin-top:15px">${[
           ["https://www.linkedin.com/in/trym-haakansson", "LinkedIn", "ta kontakt"],
           ["https://github.com/trymhaak", "GitHub", "kode og prosjekter"],
-          ["https://trym.cloud/writing/", "Tekniske notater", "sikkerhet og AI"],
-          ["https://trym.cloud/cv/", "CV", "erfaring"],
+          ["https://trym.vidt.no/writing/", "Tekniske notater", "sikkerhet og AI"],
+          ["https://trym.vidt.no/cv/", "CV", "erfaring"],
         ]
           .map(
             ([url, name, hint]) =>
@@ -598,7 +598,7 @@ function route() {
   $("#metric-value").textContent = project ? `${project.number}/07` : "07";
   $("#focus-state").textContent = page?.name || "help";
   $("#page-announcement").textContent = `Viser ${page?.name || "hjelp"}.`;
-  document.title = `${id === "oversikt" ? "Trym Håkansson" : page?.name || "Hjelp"} · trym.cloud`;
+  document.title = `${id === "oversikt" ? "Trym Håkansson" : page?.name || "Hjelp"} · trym.vidt.no`;
   selectWheel(id);
   renderTerminal(id);
   if (focusMain) $("#main").focus({ preventScroll: true });
