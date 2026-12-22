@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://trym.cloud/sitemap.xml
+Sitemap: https://trym.vidt.no/sitemap.xml

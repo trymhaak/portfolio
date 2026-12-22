@@ -50,7 +50,7 @@ Alle sju prosjektvisninger ble åpnet. Mobilbredder 320 og 390 px og mellomforma
 registrert i testnettleseren.
 
 `npm run check` kontrollerer syntaks, og `npm run build` kontrollerer alle
-lokale HTML-ressursreferanser. Integrasjonen i trym.cloud kontrolleres i
+lokale HTML-ressursreferanser. Integrasjonen i trym.vidt.no kontrolleres i
 nettstedets eksisterende test-, innholds- og byggeflyt før publisering.
 
 ## Avgrensning
@@ -70,9 +70,9 @@ er en visuell kladd, ikke en JavaScript-runtime.
 ## Innholdskilder
 
 - [Tryms offentlige GitHub-profil](https://github.com/trymhaak)
-- [Microsoft-sikkerhet hos Spirhed](https://trym.cloud/security/)
-- [CV](https://trym.cloud/cv/)
-- [Håkansson Labs](https://trym.cloud/labs/)
+- [Microsoft-sikkerhet hos Spirhed](https://trym.vidt.no/security/)
+- [CV](https://trym.vidt.no/cv/)
+- [Håkansson Labs](https://trym.vidt.no/labs/)
 - [Politipuls](https://politipuls.no)
 - [Festivoo, inkludert oppgitt testfase](https://festivoo.no/om-oss)
 - [Morgenbriefs gjeldende forskningsside](https://morgenbrief.no)
